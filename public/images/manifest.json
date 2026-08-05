@@ -1,0 +1,385 @@
+{
+  "sourceUrl": "http://www.rochelle-comeaux.cbselectre.com/",
+  "images": [
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/common/logo_1.png",
+      "alt": "Coldwell Banker Select common",
+      "title": "Coldwell Banker Select",
+      "nearestHeading": "COLDWELL BANKER SELECT REAL ESTATE",
+      "context": "800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close",
+      "linkHref": "https://www.cbselectre.com/",
+      "localPath": "public/images/logo_1-d1f43bb4e9.png",
+      "contentType": "image/png",
+      "bytes": 15828
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/common/burger-icon.png",
+      "alt": "Quick Menu",
+      "nearestHeading": "COLDWELL BANKER SELECT REAL ESTATE",
+      "context": "800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close",
+      "linkHref": "javascript:void(0);",
+      "localPath": "public/images/burger-icon-21c4e3ef7e.png",
+      "contentType": "image/png",
+      "bytes": 1840
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/common/close.png",
+      "alt": "close",
+      "nearestHeading": "COLDWELL BANKER SELECT REAL ESTATE",
+      "context": "Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close",
+      "linkHref": "https://www.cbselectre.com/#main-content",
+      "localPath": "public/images/close-8d4456d914.png",
+      "contentType": "image/png",
+      "bytes": 3476
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/common/logo.png",
+      "alt": "Coldwell Banker Select Real Estate",
+      "context": "Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my information for account registration, website security, fraud/spam prevention, and safe operation of this website, as described in the Privacy Policy. Please Wait... Or Connect with: Submit Cancel Please Wait...",
+      "localPath": "public/images/logo-84450c0edf.png",
+      "contentType": "image/png",
+      "bytes": 13886
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/images/loading.gif",
+      "alt": "loading",
+      "context": "Send Email Again Please Wait... Forgot your password? Sign In Please Wait...",
+      "localPath": "public/images/loading-dcabdd743f.gif",
+      "contentType": "image/gif",
+      "bytes": 1849
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/common/fb-logo.png",
+      "alt": "Facebook Login",
+      "context": "Sign Up I consent to the collection and use of my information for account registration, website security, fraud/spam prevention, and safe operation of this website, as described in the Privacy Policy. Please Wait... Or Connect with:",
+      "linkHref": "https://www.facebook.com/v2.10/dialog/oauth?client_id=589541284398042&state=4a111b6e3dcab1d8da7aca3fbe13de21&response_type=code&sdk=php-sdk-5.6.2&redirect_uri=https%3A%2F%2Fwww.cbselectre.com%2Fvendors%2Ffacebook%2Ffb-callback.php&scope=email",
+      "linkText": "Or Connect with:",
+      "localPath": "public/images/fb-logo-1ec35306db.png",
+      "contentType": "image/png",
+      "bytes": 7017
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/c21select/images/common/btn_search.png",
+      "alt": "Property Search",
+      "context": "WHERE HOME BEGINS For Sale For Rent Opens a new window Agents Offices",
+      "linkHref": "javascript:void(0);",
+      "localPath": "public/images/btn_search-7f7efce213.png",
+      "contentType": "image/png",
+      "bytes": 3416
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/landing/find-agent.jpg",
+      "nearestHeading": "FIND AN AGENT",
+      "context": "FIND AN AGENT GET TO KNOW OUR EXPERIENCED BROKERS Work with a local Coldwell Banker Select agent who can help find the right real estate listing for you. Our agents and brokers pride themselves in having the most up-to-date knowledge about the local real estate market, and are ready to help with your real estate search. Meet Our Team",
+      "localPath": "public/images/find-agent-07d0021c19.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 60998
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/landing/luxury-home-entrance-sm.jpg",
+      "alt": "global luxury photo",
+      "nearestHeading": "global luxury",
+      "context": "global luxury YOUR GUIDE TO LUXURY LIVING Coldwell Banker Global Luxury is recognized as a world leader in the marketing of exceptional properties. Unlock the expertise and global connections of our elite Luxury Property Specialists. View our portfolio of Global Luxury mountain homes. Learn More",
+      "localPath": "public/images/luxury-home-entrance-sm-feafa22b47.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 99907
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/new-agentsite/movemeterlogo.png",
+      "context": "Considering a move? Use data to compare where you live to any other location in America. CALCULATE",
+      "localPath": "public/images/movemeterlogo-0ea6933b51.png",
+      "contentType": "image/png",
+      "bytes": 10457
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/landing/Awards-Designations-2022_33.jpg",
+      "context": "Skip Navigation or Skip to Content 800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my informa...",
+      "localPath": "public/images/awards-designations-2022_33-17e3e005de.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 19564
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/landing/Awards-Designations-2022_Chairmans.jpg",
+      "context": "Skip Navigation or Skip to Content 800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my informa...",
+      "localPath": "public/images/awards-designations-2022_chairmans-5c48207040.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 27264
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/landing/Awards-Designations-2022_RISMedia.jpg",
+      "context": "Skip Navigation or Skip to Content 800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my informa...",
+      "localPath": "public/images/awards-designations-2022_rismedia-ce3924a99c.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40926
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/landing/Awards-Designations-2022_Premier-Office.jpg",
+      "context": "Skip Navigation or Skip to Content 800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my informa...",
+      "localPath": "public/images/awards-designations-2022_premier-office-0252b1e473.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 25428
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/landing/luxury-mountain-home-sm.jpg",
+      "nearestHeading": "SELL YOUR HOME",
+      "context": "SELL YOUR HOME USE OUR LOCAL EXPERTS TO GET THE MOST OUT OF YOUR SALE Thinking of selling your home? On average, Coldwell Banker homes earn 13.7% higher sales price then other real estate companies nationwide. Put the most powerful real estate selling network in the country to work for you. Get Started",
+      "localPath": "public/images/luxury-mountain-home-sm-918eac586f.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 144577
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/",
+      "pageTitle": "Coldwell Banker Select Real Estate, serving Northern Nevada and Northern California with 33 offices and over 1,000 agents!",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/common/f-banner.png",
+      "alt": "Fidelity Banner",
+      "context": "Skip Navigation or Skip to Content 800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my informa...",
+      "linkHref": "https://www.homewarranty.com/",
+      "localPath": "public/images/f-banner-64833f7238.png",
+      "contentType": "image/png",
+      "bytes": 46823
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/About_Our_Company",
+      "pageTitle": "Coldwell Banker Select Real Estate, a member of the Select Group, Northern CA and NV largest real estate company with Thirty Seven Years of Success and Over One-Thousand People Strong",
+      "sourceUrl": "https://upload.terabitz.com/u/c21select/staticpages/sp_1591050082.jpg",
+      "nearestHeading": "About Our Company",
+      "context": "Skip Navigation or Skip to Content 800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my informa...",
+      "localPath": "public/images/sp_1591050082-0f8c21592c.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 856369
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/About_Our_Company",
+      "pageTitle": "Coldwell Banker Select Real Estate, a member of the Select Group, Northern CA and NV largest real estate company with Thirty Seven Years of Success and Over One-Thousand People Strong",
+      "sourceUrl": "https://upload.terabitz.com/u/c21select/staticpages/sp_1592334836.png",
+      "nearestHeading": "About Our Company",
+      "context": "Skip Navigation or Skip to Content 800-992-3883 Client Login or Sign Up Home About us Communities Community Information Community Market Reports Community Events Learn About Buying About Selling About Finance Careers in Real Estate Services Agents Offices Employer Program Regional Search Contact Us Agent Login close Welcome to Sign In New Account Forgot Password Send Email Again Please Wait... Forgot your password? Sign In Please Wait... Sign Up I consent to the collection and use of my informa...",
+      "localPath": "public/images/sp_1592334836-756b8481a8.png",
+      "contentType": "image/png",
+      "bytes": 127504
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/marketreport/",
+      "pageTitle": "Reno, NV Real Estate Market",
+      "sourceUrl": "https://cdn.photos.sparkplatform.com/nv/20251124142837775782000000-o.jpg",
+      "alt": "2490 Manzanita Lane, Reno, NV 89509",
+      "nearestHeading": "Reno, NV Homes for Sale",
+      "context": "2490 Manzanita Lane, Reno, NV 89509 Beds 4 Baths 8 Sqft 19,347 Built 2004 MLS#250058549 $13,950,000 Residential Listed by RE/MAX Professionals-Reno",
+      "linkHref": "https://www.cbselectre.com/homes/Residential/2490-Manzanita-Lane-Reno/NV/89509/176250058549/index.html",
+      "localPath": "public/images/20251124142837775782000000-o-38873e54ec.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 555182
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/marketreport/",
+      "pageTitle": "Reno, NV Real Estate Market",
+      "sourceUrl": "https://cdn.photos.sparkplatform.com/nv/20260723224357181288000000-o.jpg",
+      "alt": "515 Rhodes Road, Reno, NV 89521",
+      "nearestHeading": "Reno, NV Homes for Sale",
+      "context": "515 Rhodes Road, Reno, NV 89521 Beds 7 Baths 8 Sqft 11,591 Built 2005 MLS#260009474 $10,950,000 Residential Listed by Sierra Sotheby's International",
+      "linkHref": "https://www.cbselectre.com/homes/Residential/515-Rhodes-Road-Reno/NV/89521/176260009474/index.html",
+      "localPath": "public/images/20260723224357181288000000-o-38032d755f.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 451474
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/marketreport/",
+      "pageTitle": "Reno, NV Real Estate Market",
+      "sourceUrl": "https://cdn.photos.sparkplatform.com/nv/20260705233519637590000000-o.jpg",
+      "alt": "Western Skies Drive #016-720-26, Reno, NV 89521",
+      "nearestHeading": "Reno, NV Homes for Sale",
+      "context": "Western Skies Drive #016-720-26, Reno, NV 89521 Beds - Baths - Sqft 0 Built 0 MLS#260003639 $10,000,000 Land Listed by e Xp Realty, LLC",
+      "linkHref": "https://www.cbselectre.com/homes/Land/Western-Skies-Drive-Reno/NV/89521/176260003639/index.html",
+      "localPath": "public/images/20260705233519637590000000-o-131b557439.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 352699
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/marketreport/",
+      "pageTitle": "Reno, NV Real Estate Market",
+      "sourceUrl": "https://cdn.photos.sparkplatform.com/nv/20260326214105846145000000-o.jpg",
+      "alt": "6025 Lake Geneva Drive, Reno, NV 89511",
+      "nearestHeading": "Reno, NV Homes for Sale",
+      "context": "6025 Lake Geneva Drive, Reno, NV 89511 Beds 6 Baths 6 Sqft 9,691 Built 1999 MLS#260003759 $7,350,000 Residential Listed by Dickson Realty - Montreux",
+      "linkHref": "https://www.cbselectre.com/homes/Residential/6025-Lake-Geneva-Drive-Reno/NV/89511/176260003759/index.html",
+      "localPath": "public/images/20260326214105846145000000-o-86338fbe9a.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 330433
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Finance_With_Select",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/staticpage/Stanford-Mortgage-Logo.png",
+      "alt": "Stanford Mortgage",
+      "nearestHeading": "Apply Online with Stanford Mortgage",
+      "context": "Our Lending Partner Stanford Mortgage (CA and NV) As part of the Select Group Family, Stanford Mortgage is a trusted part of our team for many homebuyers. With locations in Northern California and Nevada, Stanford Mortgage is staffed with a top team of knowledgeable and professional Mortgage Advisors, Processors and Admin staff. As a mortgage banker (a division of Pinnacle Capital Mortgage Corp), Stanford Mortgage offers a wide array of mortgage choices and programs and their licensed mortgage ...",
+      "linkHref": "https://start.foamortgage.com/loan-purpose/?nmls=231156",
+      "localPath": "public/images/stanford-mortgage-logo-dfa3903f43.png",
+      "contentType": "image/png",
+      "bytes": 12313
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Join_Our_Team",
+      "pageTitle": "Join Coldwell Banker Select Team of Professionals, Pre License and New Agent Training, Careers in Real Estate, Nevada Pre License School",
+      "sourceUrl": "http://upload.terabitz.com/u/cbselect/staticpages/sp_1705377035.jpg",
+      "nearestHeading": "Join Our Team",
+      "context": "Interested a career in real estate and becoming a successful REALTOR®?Click Here to get started",
+      "localPath": "public/images/sp_1705377035-08ca51e2b0.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2068526
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Select_Group_Services",
+      "pageTitle": "The Select Group offers professional services in Northern Nevada and Lake Tahoe.  Coldwell Banker Select, real estate sales, rentals, property management, residential and commercial",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/staticpage/SelectSuccessLogo.png",
+      "alt": "Select Success",
+      "nearestHeading": "Select Academy of Real Estate",
+      "context": "Select Academy of Real Estate Begin a Rewarding Career in Real Estate Today ! Our experienced and dedicated team of Career Development managers and trainers will work with you to assist you with every step of the process to become a licensed real estate agent. From our unique online and live Pre Licensing Courses, to our FREE Exam Prep course and on through our exclusive New Agent Career Development Course, our goal is to jump start you quickly into a successful career in real estate. More Info...",
+      "localPath": "public/images/selectsuccesslogo-cd13d8503f.png",
+      "contentType": "image/png",
+      "bytes": 10450
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Employer_Program",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://upload.terabitz.com/u/cbselect/staticpages/sp_1594751773.png",
+      "nearestHeading": "Employer Program",
+      "context": "Buying or Selling | Finance Lending | Residential and Commercial Our Partners & Employers help you navigate the world of real estate. Whetheryou're thinking about buying, selling, relocating, refinancing, or even managingyour investment properties, we have you covered!Contact us today to learn about the Amazing Savings availablethrough Qualified Employer Groups!(866) 773-1732selectincentives@selectgroupre.comselectreincentives.com Click Here to Download",
+      "localPath": "public/images/sp_1594751773-968fbc672b.png",
+      "contentType": "image/png",
+      "bytes": 23642
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Employer_Program",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://upload.terabitz.com/u/cbselect/staticpages/sp_1594751386.jpg",
+      "nearestHeading": "Employer Program",
+      "context": "Our Partners & Employers help you navigate the world of real estate. Whetheryou're thinking about buying, selling, relocating, refinancing, or even managingyour investment properties, we have you covered!Contact us today to learn about the Amazing Savings availablethrough Qualified Employer Groups!(866) 773-1732selectincentives@selectgroupre.comselectreincentives.com Click Here to Download",
+      "localPath": "public/images/sp_1594751386-6c6b0a7bfe.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1091676
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Employer_Program",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://upload.terabitz.com/u/cbselect/staticpages/sp_1594753467.png",
+      "nearestHeading": "Employer Program",
+      "context": "Our Partners & Employers help you navigate the world of real estate. Whetheryou're thinking about buying, selling, relocating, refinancing, or even managingyour investment properties, we have you covered!Contact us today to learn about the Amazing Savings availablethrough Qualified Employer Groups!(866) 773-1732selectincentives@selectgroupre.comselectreincentives.com Click Here to Download",
+      "localPath": "public/images/sp_1594753467-a7844b3b7b.png",
+      "contentType": "image/png",
+      "bytes": 27249
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Employer_Program",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://upload.terabitz.com/u/cbselect/staticpages/sp_1594753542.png",
+      "nearestHeading": "Employer Program",
+      "context": "Our Partners & Employers help you navigate the world of real estate. Whetheryou're thinking about buying, selling, relocating, refinancing, or even managingyour investment properties, we have you covered!Contact us today to learn about the Amazing Savings availablethrough Qualified Employer Groups!(866) 773-1732selectincentives@selectgroupre.comselectreincentives.com Click Here to Download",
+      "localPath": "public/images/sp_1594753542-310dcc9617.png",
+      "contentType": "image/png",
+      "bytes": 12010
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Employer_Program",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://upload.terabitz.com/u/cbselect/staticpages/sp_1594753580.png",
+      "nearestHeading": "Employer Program",
+      "context": "Our Partners & Employers help you navigate the world of real estate. Whetheryou're thinking about buying, selling, relocating, refinancing, or even managingyour investment properties, we have you covered!Contact us today to learn about the Amazing Savings availablethrough Qualified Employer Groups!(866) 773-1732selectincentives@selectgroupre.comselectreincentives.com Click Here to Download",
+      "localPath": "public/images/sp_1594753580-09989ef992.png",
+      "contentType": "image/png",
+      "bytes": 14920
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Employer_Program",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://upload.terabitz.com/u/cbselect/staticpages/sp_1594753607.png",
+      "nearestHeading": "Employer Program",
+      "context": "Our Partners & Employers help you navigate the world of real estate. Whetheryou're thinking about buying, selling, relocating, refinancing, or even managingyour investment properties, we have you covered!Contact us today to learn about the Amazing Savings availablethrough Qualified Employer Groups!(866) 773-1732selectincentives@selectgroupre.comselectreincentives.com Click Here to Download",
+      "localPath": "public/images/sp_1594753607-c8adfc87f4.png",
+      "contentType": "image/png",
+      "bytes": 16783
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/Employer_Program",
+      "pageTitle": "Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://upload.terabitz.com/u/cbselect/staticpages/sp_1594753629.png",
+      "nearestHeading": "Employer Program",
+      "context": "Our Partners & Employers help you navigate the world of real estate. Whetheryou're thinking about buying, selling, relocating, refinancing, or even managingyour investment properties, we have you covered!Contact us today to learn about the Amazing Savings availablethrough Qualified Employer Groups!(866) 773-1732selectincentives@selectgroupre.comselectreincentives.com Click Here to Download",
+      "localPath": "public/images/sp_1594753629-b240038579.png",
+      "contentType": "image/png",
+      "bytes": 10888
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/brokerAdmin/",
+      "pageTitle": "Welcome To Coldwell Banker Select Real Estate",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/brokeradmin/logo.png",
+      "alt": "Coldwell Banker Select Real Estate",
+      "nearestHeading": "Sign in to your Account",
+      "context": "Sign in to your Account",
+      "localPath": "public/images/logo-5de656a414.png",
+      "contentType": "image/png",
+      "bytes": 17077
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/Search/",
+      "pageTitle": "Coldwell Banker Select Real Estate in Northern Nevada and Northern CA. Homes for sale and rentals-Find real estate in Reno, Property Search in Reno, Search all MLS in Reno",
+      "sourceUrl": "https://www.cbselectre.com/media/images/disclaimer/INTEROMETROLIST_SMALL.gif",
+      "alt": "INTEROMETROLIST",
+      "context": "©2026 Metro List Services, California. All rights reserved;",
+      "localPath": "public/images/interometrolist_small-d9b4401cc5.gif",
+      "contentType": "image/gif",
+      "bytes": 1910
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/Search/",
+      "pageTitle": "Coldwell Banker Select Real Estate in Northern Nevada and Northern CA. Homes for sale and rentals-Find real estate in Reno, Property Search in Reno, Search all MLS in Reno",
+      "sourceUrl": "https://www.cbselectre.com/media/cbselect/images/homesite/broker_logo.png",
+      "context": "Social preview image for this page.",
+      "localPath": "public/images/broker_logo-33e4934821.png",
+      "contentType": "image/png",
+      "bytes": 23225
+    },
+    {
+      "pageUrl": "https://www.cbselectre.com/content/The_Select_Group",
+      "pageTitle": "About The Select Group, Northern Nevada's top real full service real estate company, Coldwell Banker Select has 10 locations to serve you with friendly, professional agents and staff.",
+      "sourceUrl": "https://www.cbselectre.com/media/c21select/images/staticpage/Dan-Jacuzzi.png",
+      "alt": "Daniel Jacuzzi, President CEO",
+      "title": "Select Group Real Estate",
+      "nearestHeading": "The Select Group",
+      "context": "\"Redefining real estate with each exceptional customer experience.\" - Dan Jacuzzi, CEO Select Group of Real Estate Companies began in 1980 when Daniel Jacuzzi purchased his first office in Yuba City, CA. Today, the organization is home to 7 companies with over 33 offices throughout Northern California, Lake Tahoe and Northern Nevada. Over the past three decades, The Select Group has consistently grown, even during industry downturns by adhering to a simple commitment. We always put our clients'...",
+      "localPath": "public/images/dan-jacuzzi-6cc0e6d6f8.png",
+      "contentType": "image/png",
+      "bytes": 112577
+    }
+  ]
+}
